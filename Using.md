@@ -4,7 +4,7 @@ Copy [LibLog.cs][1] into your library and manually change the namespace OR [inst
 [1]: https://github.com/damianh/LibLog/blob/master/src/LibLog/LibLog.cs
 
 
-#### Using a logger _inside_ your library.
+#### Using a logger _inside_ your library
 
 ```csharp
 public class MyClass
@@ -22,7 +22,7 @@ public class MyClass
 }
 ```
 
-#### Consumers configuring a custom provider.
+#### Consumers configuring a custom provider
 
 ```csharp
 YourComponent.Logging.LogProvider.SetCurrentLogProvider(new CustomLogProvider())
