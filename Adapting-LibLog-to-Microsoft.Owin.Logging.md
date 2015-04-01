@@ -1,1 +1,3 @@
-See [this gist](https://gist.github.com/damianh/fa529b8346a83f7f49a9).
+`Microsoft.Owin.Logging` is Microsoft's own logging abstraction the [Katana Project](https://katanaproject.codeplex.com/SourceControl/latest#src/Microsoft.Owin/Logging/ILogger.cs). If it feels similar to LibLog's `Logger` delegate that's because there is some shared ancestry :)
+
+[This gist](https://gist.github.com/damianh/fa529b8346a83f7f49a9) should you how to adapt `Microsoft.Owin.Logging.ILogger` to `LibLog` so you can have the various `Micrsoft.Own.*` middleware logging via `LibLog`.
