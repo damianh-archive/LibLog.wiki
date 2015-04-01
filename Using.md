@@ -22,8 +22,12 @@ public class MyClass
 }
 ```
 
-#### Consumers configuring a custom provider
+By default only your code will only be able to get a logger from _within_ your library (assuming it's a single assembly). This is by design to prevent consumers of your library creating unintended coupling your library's log provider.
 
-```csharp
-YourComponent.Logging.LogProvider.SetCurrentLogProvider(new CustomLogProvider())
-```
+From _their_ perspective, intellisense will look like this:
+![](https://github.com/damianh/LibLog/blob/master/docs/external_intellisense.png)
+
+If you have a secenario where you have a single "core" project in a solution and you want LibLog's various `GetLogger()` methods available to other projects in your solutions, consider first using `[InternalsVisibleTo]` attribute.
+
+Alternatively you may optionally make the various `GetLogger()` public by defining `LIBLOG_PUBLIC` conditional compilation symbol. Be wary though of your consumers potentially creating unintended coupling your library's log provider.
+
