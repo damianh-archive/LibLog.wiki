@@ -34,5 +34,5 @@ Alternatively you may optionally make the various `GetLogger()` public by defini
 
 ![](https://github.com/damianh/LibLog/blob/master/docs/internal_intellisense.png)
 
- Be wary though of your consumers potentially creating unintended coupling your library's log provider.
+** Be wary though of your consumers potentially creating unintended coupling your library's log provider. **
 
