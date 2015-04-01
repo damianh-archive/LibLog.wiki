@@ -1,3 +1,5 @@
+#### Introduction
+
 LibLog is designed specifically and primarily for _library_ developers, who want to provide logging capability. 
 
 This has been typically achieved in one of three ways:
