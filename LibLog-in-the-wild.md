@@ -1,5 +1,6 @@
 If you know of a project that is using LibLog, please add it here :smile: 
 
+ - [ScriptCs](https://github.com/scriptcs/scriptcs)
  - [Brighter Paramore](https://iancooper.github.io/Paramore/)
  - [Cedar.HttpCommandHandling](https://github.com/damianh/Cedar.HttpCommandHandling)
  - [Fody Anotar](https://github.com/Fody/Anotar)
