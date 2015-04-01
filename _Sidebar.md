@@ -1,3 +1,4 @@
 1. [Home](Home)
-2. [Using](Using)
-3. [Extending](Extending)
+1. [Using](Using)
+1. [Extending](Extending)
+1. [Adapting LibLog to Microsoft.Owin.Logging](Adapting LibLog to Microsoft.Owin.Logging)
