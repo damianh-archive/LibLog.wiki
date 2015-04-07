@@ -10,7 +10,7 @@ This has been typically achieved in one of three ways:
 
 #### Transparent Logging support
 
-When using this in various libraries, I got fed up re-implementing / copy-pasting providers. So included in `LibLog` is transparent, reflection based support, for several loggers: `SerilogProvider`, `NLogProvider`, `Log4NetProvider`, `EntLibLogProvider`, `LoupeLogProvider`, `ColourConsoleLogger`. This is pure :cake: This means that if a user simply references one of the logging frameworks, your library _should_ automatically log to that. There is a search order (see `LogProviderResolvers`) so if there are multiple frameworks referenced in end application, this may be a gotcha.
+When using this in various libraries, I got fed up re-implementing / copy-pasting providers. So included in `LibLog` is transparent, reflection based support, for several loggers: `SerilogProvider`, `NLogProvider`, `Log4NetProvider`, `EntLibLogProvider`, `LoupeLogProvider`. This is pure :cake: This means that if a user simply references one of the logging frameworks, your library _should_ automatically log to that. There is a search order (see `LogProviderResolvers`) so if there are multiple frameworks referenced in end application, this may be a gotcha.
 
 Even though the APIs of the various loggers have been very stable over time, if they do change your library will fail gracefully. If (when!) that happens, users of your library can call `LogProvider.SetCurrentLogProvider()` to get things working again.
 
