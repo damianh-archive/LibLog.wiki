@@ -1,5 +1,6 @@
 1. [Home](Home)
 1. [Using](Using)
 1. [Extending](Extending)
+1. [A console log provider](A console log provider)
 1. [Adapting LibLog to Microsoft.Owin.Logging](Adapting LibLog to Microsoft.Owin.Logging)
 1. [LibLog in the wild](LibLog in the wild)
