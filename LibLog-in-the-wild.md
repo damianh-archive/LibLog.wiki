@@ -8,4 +8,5 @@ If you know of a project that is using LibLog, please add it here :smile:
  - [ScriptCS](https://github.com/scriptcs/scriptcs)
  - [Thinktecture.IdentityServer.v3](https://github.com/IdentityServer/Thinktecture.IdentityServer3/tree/master/source/Core/Logging)
  - [TopShelf.LibLog](https://github.com/robinvanderknaap/Topshelf.LibLog)
+ - [ArcGIS.PCL](https://github.com/davetimmins/ArcGIS.PCL)
  
