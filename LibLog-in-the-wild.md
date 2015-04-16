@@ -1,6 +1,6 @@
 If you know of a project that is using LibLog, please add it here :smile: 
 
- - [Brighter Paramore](https://iancooper.github.io/Paramore/)
+ - [Paramore](https://github.com/iancooper/Paramore)
  - [Cedar.HttpCommandHandling](https://github.com/damianh/Cedar.HttpCommandHandling)
  - [Fody Anotar](https://github.com/Fody/Anotar)
  - [MassTransit.LibLog](https://github.com/robinvanderknaap/MassTransit.LibLog)
