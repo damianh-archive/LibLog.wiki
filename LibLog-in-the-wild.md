@@ -10,4 +10,5 @@ If you know of a project that is using LibLog, please add it here :smile:
  - [TopShelf.LibLog](https://github.com/robinvanderknaap/Topshelf.LibLog)
  - [ArcGIS.PCL](https://github.com/davetimmins/ArcGIS.PCL)
  - [Hangfire](https://github.com/HangfireIO/Hangfire)
+ - [KNX.net](https://github.com/lifeemotions/knx.net)
  
