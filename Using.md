@@ -36,3 +36,18 @@ Alternatively you may optionally make the various `GetLogger()` public by defini
 
 ** Be wary though of your consumers potentially creating unintended coupling your library's log provider. **
 
+#### Diagnostic Contexts
+
+Diagnostic contexts can be opened from the `LogProvider`:
+
+            using (logProvider.OpenNestedContext("nestedmessage"))
+            {
+                //...
+            }
+
+            using (logProvider.OpenMappedContext("key", "value"))
+            {
+                //...
+            }
+
+
