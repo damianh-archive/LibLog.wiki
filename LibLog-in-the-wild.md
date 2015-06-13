@@ -11,4 +11,5 @@ If you know of a project that is using LibLog, please add it here :smile:
  - [ArcGIS.PCL](https://github.com/davetimmins/ArcGIS.PCL)
  - [Hangfire](https://github.com/HangfireIO/Hangfire)
  - [KNX.net](https://github.com/lifeemotions/knx.net)
- 
+ - [uHttpSharp](https://github.com/Code-Sharp/uHttpSharp)
+ - [WampSharp](https://github.com/Code-Sharp/WampSharp)
