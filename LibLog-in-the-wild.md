@@ -13,3 +13,4 @@ If you know of a project that is using LibLog, please add it here :smile:
  - [KNX.net](https://github.com/lifeemotions/knx.net)
  - [uHttpSharp](https://github.com/Code-Sharp/uHttpSharp)
  - [WampSharp](https://github.com/Code-Sharp/WampSharp)
+ - [Metrics.NET](https://github.com/etishor/Metrics.NET)
