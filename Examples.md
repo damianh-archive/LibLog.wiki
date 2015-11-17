@@ -1,1 +1,1 @@
-[See example projects in repository](https://github.com/damianh/LibLog/tree/dev/src)
+[See example projects in repository](https://github.com/damianh/LibLog/tree/master/src)
