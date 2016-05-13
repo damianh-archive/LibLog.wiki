@@ -28,7 +28,7 @@ From _their_ perspective, intellisense will look like this:
 
 ![](https://github.com/damianh/LibLog/blob/master/docs/external_intellisense.png)
 
-If you have a secenario where you have a single "core" project in a solution and you want LibLog's various `GetLogger()` methods available to other projects in your solutions, consider first using `[InternalsVisibleTo]` attribute.
+If you have a scenario where you have a single "core" project in a solution and you want LibLog's various `GetLogger()` methods available to other projects in your solutions, consider first using `[InternalsVisibleTo]` attribute.
 
 Alternatively you may optionally make the various `GetLogger()` public by defining `LIBLOG_PUBLIC` conditional compilation symbol. Your consumer's intellisense will look like this:
 
