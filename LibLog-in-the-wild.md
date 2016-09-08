@@ -14,3 +14,4 @@ If you know of a project that is using LibLog, please add it here :smile:
  - [uHttpSharp](https://github.com/Code-Sharp/uHttpSharp)
  - [WampSharp](https://github.com/Code-Sharp/WampSharp)
  - [Metrics.NET](https://github.com/etishor/Metrics.NET)
+ - [ConfigR](https://github.com/config-r/config-r)
