@@ -15,3 +15,4 @@ If you know of a project that is using LibLog, please add it here :smile:
  - [WampSharp](https://github.com/Code-Sharp/WampSharp)
  - [Metrics.NET](https://github.com/etishor/Metrics.NET)
  - [ConfigR](https://github.com/config-r/config-r)
+ - [IdentityServer3](https://github.com/IdentityServer/IdentityServer3)
