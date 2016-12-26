@@ -16,3 +16,4 @@ If you know of a project that is using LibLog, please add it here :smile:
  - [Metrics.NET](https://github.com/etishor/Metrics.NET)
  - [ConfigR](https://github.com/config-r/config-r)
  - [IdentityServer3](https://github.com/IdentityServer/IdentityServer3)
+ - [Quartz.NET](https://github.com/quartznet/quartznet)
