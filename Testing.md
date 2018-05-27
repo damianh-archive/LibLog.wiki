@@ -1,0 +1,1 @@
+The recommended practice is not to mock `ILog` in tests. It may be difficult to get the exact behavior. Instead wire up an in-memory sink with a real logging library (they all support that). You can then prob the messages from the sink if you need to assert any logs.
