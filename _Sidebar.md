@@ -2,3 +2,4 @@
 1. [Using](Using)
 1. [Extending](Extending)
 1. [Examples](Examples)
+1. [Testing Guidance](Testing Guidance)
