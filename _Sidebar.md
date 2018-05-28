@@ -1,5 +1,6 @@
 1. [Home](Home)
 1. [Using](Using)
+1. [Compiler Directives](Compilation-Directives)
 1. [Extending](Extending)
 1. [Examples](Examples)
 1. [Testing Guidance](Testing-Guidance)
