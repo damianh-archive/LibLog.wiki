@@ -1,7 +1,7 @@
 Copy [LibLog.cs][1] into your library and manually change the namespace OR [install the nuget package][0] which contains the source and which will automatically set the namespace to your project's root namespace (if using Visual Studio).
 
 [0]: https://www.nuget.org/packages/LibLog
-[1]: https://github.com/damianh/LibLog/blob/master/src/LibLog/LibLog.cs
+[1]: https://github.com/damianh/LibLog/blob/master/src/LibLog/LogProvider.cs.pp
 
 
 #### Using a logger _inside_ your library
