@@ -18,3 +18,4 @@ If you know of a project that is using LibLog, please add it here :smile:
  - [IdentityServer3](https://github.com/IdentityServer/IdentityServer3)
  - [Quartz.NET](https://github.com/quartznet/quartznet)
  - [EasyNetQ](https://github.com/EasyNetQ/EasyNetQ)
+ - [Datadog .NET Tracer](https://github.com/DataDog/dd-trace-dotnet)
